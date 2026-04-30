@@ -23,5 +23,5 @@ variable "private_subnet_cidr" {
 
 variable "region" {
   type    = string
-  default = "ap-northeast-2"
+  default = "us-west-1"
 }
